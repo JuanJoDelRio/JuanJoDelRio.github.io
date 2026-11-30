@@ -1,0 +1,8 @@
+/* Una curva (--ease). Solo opacity, transform y clip-path. */
+.js [data-reveal]{opacity:0;transform:translateY(.3em);transition:opacity var(--d-reveal) var(--ease),transform var(--d-reveal) var(--ease);transition-delay:calc(var(--i,0)*var(--stagger))}
+.js [data-reveal="media"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path var(--d-reveal) var(--ease)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+.js [data-reveal="media"].is-in{clip-path:inset(0)}
+@media(prefers-reduced-motion:reduce){
+.js [data-reveal],.js [data-reveal="media"]{opacity:0;transform:none;clip-path:none;transition:opacity 150ms linear;transition-delay:0s}
+.js [data-reveal].is-in{opacity:1}}

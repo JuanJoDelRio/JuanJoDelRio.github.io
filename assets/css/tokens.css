@@ -1,0 +1,13 @@
+/* Tokens: fuente única de color, tipografía, espaciado y movimiento */
+:root{
+--paper:#F2EEE6;--paper-deep:#E8E2D6;--ink:#111;--ink-soft:#5A5750;--line:#D3CEC4;--accent:#D93A16;--ph-bg:#F7DDD3;
+--serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+--s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:32px;--s6:48px;--s7:64px;--s8:96px;--s9:128px;--s10:192px;
+--t-xl:clamp(64px,12vw,192px);--t-l:clamp(48px,8vw,120px);--t-1:clamp(40px,5.5vw,80px);
+--t-2:clamp(30px,3.6vw,52px);--t-3:clamp(22px,2.2vw,32px);
+--t-lead:clamp(20px,1.7vw,26px);--t-body:clamp(16px,.25vw + 15px,17px);
+--cols:4;--m:20px;--g:16px;--sec:var(--s8);
+--ease:cubic-bezier(.22,1,.36,1);--d-micro:150ms;--d-ui:300ms;--d-reveal:700ms;--d-page:600ms;--stagger:60ms}
+@media(min-width:768px){:root{--cols:8;--m:32px;--g:20px}}
+@media(min-width:1024px){:root{--cols:12;--m:48px;--g:24px;--sec:var(--s9)}}
