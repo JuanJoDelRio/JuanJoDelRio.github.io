@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="assets/css/tokens.css">
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/layout.css">
-<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/components.css?v=2">
 <link rel="stylesheet" href="assets/css/motion.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -40,16 +40,8 @@
 <section class="inverse section" id="reel" aria-label="Showreel"><div class="wrap">
 <figure class="reel" data-reel data-reveal="media">
 <div class="reel__frame"><div class="ph-box reel__ph">[PLACEHOLDER: showreel · 16:9 · 45–60 s]</div>
-<video
-  src="assets/video/showreel/reel-home-720.mp4"
-  muted
-  loop
-  autoplay
-  playsinline
-  preload="metadata"
-  aria-label="Showreel"
-></video></div>
-<figcaption class="reel__cap"><span class="caption"><span class="ph">[PLACEHOLDER: year · running time]</span></span><button class="sound" data-sound type="button" aria-pressed="false">Sound on</button></figcaption>
+<video muted loop playsinline preload="none" poster="assets/img/showreel-poster.jpg" data-src="assets/video/showreel/reel-home-720.mp4" aria-label="Showreel"></video></div>
+<figcaption class="reel__cap"><span class="caption"><span class="ph">[PLACEHOLDER: year]</span> · 0:53</span><button class="sound" data-sound type="button" aria-pressed="false">Sound on</button></figcaption>
 </figure></div></section>
 
 <section class="wrap section section--tight"><div class="grid">
@@ -104,6 +96,6 @@
 <!-- @footer:end -->
 <script src="assets/js/nav.js" defer></script>
 <script src="assets/js/reveal.js" defer></script>
-<script src="assets/js/video.js" defer></script>
+<script src="assets/js/video.js?v=2" defer></script>
 </body>
 </html>
